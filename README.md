@@ -1225,6 +1225,7 @@ This repository is for our paper:
 ### Safety & Robustness
 | Title & Authors | Introduction | Links |
 |:--|  :----: | :---:|
+|[![Publish](https://img.shields.io/badge/Conference-AAAI_2026-blue)]()<br>[BadThink: Triggered Overthinking Attacks on Chain-of-Thought Reasoning in Large Language Models](https://arxiv.org/abs/2511.10714) <br> Shuaitong Liu, Renjue Li, Lijia Yu, Lijun Zhang, Zhiming Liu, Gaojie Jin |<img width="1002" alt="image" src="https://arxiv.org/html/2511.10714v1/Figure2.svg"> |[Paper](https://arxiv.org/abs/2511.10714)| [//]: #12/23
 
 
 ### Evaluation and Benchmarks
