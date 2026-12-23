@@ -80,8 +80,11 @@ This repository is for our paper:
   - [Let Decoding More Efficient](#Let-Decoding-More-Efficient)
     - [Efficient TTS](#Efficient-TTS)
     - [Other Optimal Methods](#Other-Optimal-Methods)
-  - [Efficient Multimodal Reasoning](#efficient-agentic-reasoning)
+  - [Efficient Multimodal Reasoning](#efficient-multimodal-reasoning)
+    - [Efficient Embodied Reasoning](#efficient-embodied-reasoning)
   - [Efficient Agentic Reasoning](#Efficient-Agentic-Reasoning)
+  - [Analysis](#analysis)
+  - [Safety & Robustness](#safety--robustness)
   - [Evaluation and Benchmarks](#Evaluation-and-Benchmarks)
   - [Background Papers](#Background-Papers)
   - [Competition](#Competition)
@@ -1098,6 +1101,10 @@ This repository is for our paper:
 
 
 
+#### Efficient Embodied Reasoning
+| Title & Authors | Introduction | Links |
+|:--|  :----: | :---:|
+
 ###### Background Papers (multimodal reasoning)
 
 | Title & Authors | Introduction | Links |
@@ -1207,6 +1214,16 @@ This repository is for our paper:
 |[ParallelMuse: Agentic Parallel Thinking for Deep Information Seeking](https://arxiv.org/abs/2510.24698) <br> Baixuan Li, Dingchu Zhang, Jialong Wu, Wenbiao Yin, Zhengwei Tao, Yida Zhao, Liwen Zhang, Haiyang Shen, Runnan Fang, Pengjun Xie, Jingren Zhou, Yong Jiang |<img width="1002" alt="image" src="https://arxiv.org/html/2510.24698v1/parallelmuse_method.png"> |[Paper](https://arxiv.org/abs/2510.24698)| [//]: #12/23
 |[ThinkBrake: Mitigating Overthinking in Tool Reasoning](https://arxiv.org/abs/2510.00546) <br> Minjae Oh, Sangjun Song, Seungkyu Lee, Sungmin Jo, Yohan Jo |<img width="1002" alt="image" src="https://arxiv.org/html/2510.00546v2/x1.png"> |[Paper](https://arxiv.org/abs/2510.00546)| [//]: #10/30
 
+
+
+### Analysis
+| Title & Authors | Introduction | Links |
+|:--|  :----: | :---:|
+
+
+### Safety & Robustness
+| Title & Authors | Introduction | Links |
+|:--|  :----: | :---:|
 
 
 ### Evaluation and Benchmarks
