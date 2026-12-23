@@ -1219,6 +1219,7 @@ This repository is for our paper:
 ### Analysis
 | Title & Authors | Introduction | Links |
 |:--|  :----: | :---:|
+|[Can Aha Moments Be Fake? Towards Quantifying Decorative and True Thinking in Chain-of-Thought](https://arxiv.org/abs/2510.24941) <br> Jiachen Zhao, Yiyou Sun, Weiyan Shi, Dawn Song |<img width="1002" alt="image" src="https://arxiv.org/html/2510.24941v4/mats-iclr-teaser-fig.png"> |[Paper](https://arxiv.org/abs/2510.24941)| [//]: #12/23
 
 
 ### Safety & Robustness
