@@ -1104,6 +1104,7 @@ This repository is for our paper:
 #### Efficient Embodied Reasoning
 | Title & Authors | Introduction | Links |
 |:--|  :----: | :---:|
+|[![Publish](https://img.shields.io/badge/Conference-CVPR_2026-blue)]()<br>[Latent Chain-of-Thought World Modeling for End-to-End Driving](https://arxiv.org/abs/2512.10226) <br> Shuhan Tan, Kashyap Chitta, Yuxiao Chen, Ran Tian, Yurong You, Yan Wang, Wenjie Luo, Yulong Cao, Philipp Krahenbuhl, Marco Pavone, Boris Ivanovic |<img width="1002" alt="image" src="https://arxiv.org/html/2512.10226v3/method_arxiv.png"> |[Paper](https://arxiv.org/abs/2512.10226)| [//]: #12/23
 
 ###### Background Papers (multimodal reasoning)
 
@@ -1219,6 +1220,7 @@ This repository is for our paper:
 ### Analysis
 | Title & Authors | Introduction | Links |
 |:--|  :----: | :---:|
+|[State over Tokens: Characterizing the Role of Reasoning Tokens](https://arxiv.org/abs/2512.12777) <br> Mosh Levy, Zohar Elyoseph, Shauli Ravfogel, Yoav Goldberg | |[Paper](https://arxiv.org/abs/2512.12777)| [//]: #12/23
 |[Can Aha Moments Be Fake? Towards Quantifying Decorative and True Thinking in Chain-of-Thought](https://arxiv.org/abs/2510.24941) <br> Jiachen Zhao, Yiyou Sun, Weiyan Shi, Dawn Song |<img width="1002" alt="image" src="https://arxiv.org/html/2510.24941v4/mats-iclr-teaser-fig.png"> |[Paper](https://arxiv.org/abs/2510.24941)| [//]: #12/23
 
 
