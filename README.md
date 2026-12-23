@@ -1220,6 +1220,8 @@ This repository is for our paper:
 ### Analysis
 | Title & Authors | Introduction | Links |
 |:--|  :----: | :---:|
+|[Chain Of Thought Compression: A Theoretical Analysis](https://arxiv.org/abs/2601.21576) <br> Juncai Li, Ru Li, Yuxiang Zhou, Boxiang Ma, Jeff Z. Pan |<img width="1002" alt="image" src="https://arxiv.org/html/2601.21576v2/fig-2.png"> |[Paper](https://arxiv.org/abs/2601.21576)| [//]: #12/23
+|[![Publish](https://img.shields.io/badge/Conference-ACL_2026-blue)]()<br>[Do LLMs Encode Functional Importance of Reasoning Tokens?](https://arxiv.org/abs/2601.03066) <br> Janvijay Singh, Dilek Hakkani-Tür |<img width="1002" alt="image" src="https://arxiv.org/html/2601.03066v3/Figure-1.png"> |[Paper](https://arxiv.org/abs/2601.03066)| [//]: #12/23
 |[State over Tokens: Characterizing the Role of Reasoning Tokens](https://arxiv.org/abs/2512.12777) <br> Mosh Levy, Zohar Elyoseph, Shauli Ravfogel, Yoav Goldberg | |[Paper](https://arxiv.org/abs/2512.12777)| [//]: #12/23
 |[Can Aha Moments Be Fake? Towards Quantifying Decorative and True Thinking in Chain-of-Thought](https://arxiv.org/abs/2510.24941) <br> Jiachen Zhao, Yiyou Sun, Weiyan Shi, Dawn Song |<img width="1002" alt="image" src="https://arxiv.org/html/2510.24941v4/mats-iclr-teaser-fig.png"> |[Paper](https://arxiv.org/abs/2510.24941)| [//]: #12/23
 
@@ -1227,6 +1229,8 @@ This repository is for our paper:
 ### Safety & Robustness
 | Title & Authors | Introduction | Links |
 |:--|  :----: | :---:|
+|[Sponge Tool Attack: Stealthy Denial-of-Efficiency against Tool-Augmented Agentic Reasoning](https://arxiv.org/abs/2601.17566) <br> Qi Li, Xinchao Wang |<img width="1002" alt="image" src="https://arxiv.org/html/2601.17566v1/teasor_tool_4.png"> |[Paper](https://arxiv.org/abs/2601.17566)| [//]: #12/23
+|[CODE: A Contradiction-Based Deliberation Extension Framework for Overthinking Attacks on Retrieval-Augmented Generation](https://arxiv.org/abs/2601.13112) <br> Xiaolei Zhang, Xiaojun Jia, Liquan Chen, Songze Li |<img width="1002" alt="image" src="https://arxiv.org/html/2601.13112v1/final.png"> |[Paper](https://arxiv.org/abs/2601.13112)| [//]: #12/23
 |[![Publish](https://img.shields.io/badge/Conference-AAAI_2026-blue)]()<br>[BadThink: Triggered Overthinking Attacks on Chain-of-Thought Reasoning in Large Language Models](https://arxiv.org/abs/2511.10714) <br> Shuaitong Liu, Renjue Li, Lijia Yu, Lijun Zhang, Zhiming Liu, Gaojie Jin |<img width="1002" alt="image" src="https://arxiv.org/html/2511.10714v1/Figure2.svg"> |[Paper](https://arxiv.org/abs/2511.10714)| [//]: #12/23
 
 
